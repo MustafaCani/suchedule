@@ -4,6 +4,6 @@
 // changes, so browsers never keep serving a stale copy.
 const termConfig = [
     {term: '202503', dataVersion: 111},
-    {term: '202601', dataVersion: 151},
-    {term: '202602', dataVersion: 155}
+    {term: '202601', dataVersion: 156},
+    {term: '202602', dataVersion: 156}
 ];
